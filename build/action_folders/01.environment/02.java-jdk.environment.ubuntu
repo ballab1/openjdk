@@ -16,4 +16,4 @@ else
     )
 fi
 
-crf.updateRuntimeEnvironment "${env_jdk[@]}" 
+crf::updateRuntimeEnvironment "${env_jdk[@]}"
